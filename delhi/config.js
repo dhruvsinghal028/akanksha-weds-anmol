@@ -18,12 +18,13 @@ window.WEDDING = {
     bride: {
       name: "Dr. Akanksha",
       relation: "Daughter of",
-      parents: "Mrs. Rita Ji & Mr. Vijay Ji"
+      /*   is a space that cannot break across lines, so each name stays together */
+      parents: "Mrs. Rita Singhal & Mr. Vijay Singhal"
     },
     groom: {
       name: "Anmol",
       relation: "Son of",
-      parents: "Mrs. Sushma Ji & Mr. Madan Mohan Ji"
+      parents: "Mrs. Sushma Piplani & Mr. Madan Mohan Piplani"
     },
     connector: "weds",
     monogram: ["A", "A"]
