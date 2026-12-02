@@ -7,12 +7,24 @@ Double-click `index.html`. It opens in your browser. An internet connection is n
 
 If your computer has animation effects turned off (Windows: Settings → Accessibility → Visual effects → Animation effects), the site shows its calmer version: no envelope animation, falling petals or confetti. Turn the setting on to see them.
 
+## Two versions of the invitation
+| | Hindi (everyone) | English (Delhi guests) |
+|---|---|---|
+| Open | `index.html` | `delhi/index.html` |
+| Online address | `.../akanksha-weds-anmol/` | `.../akanksha-weds-anmol/delhi/` |
+| Content file | `js/config.js` | `delhi/config.js` |
+| WhatsApp preview | top of `index.html` | top of `delhi/index.html` |
+| Preview picture | `assets/og-image.jpg` | `assets/og-image-delhi.jpg` |
+| Events | all five ceremonies | Reception and Phere only |
+
+Both use the same design, music, pictures and scripts. Only the content files differ, so **a change to text in one does not change the other**. If you change the venue, a time or a map link, change it in both content files.
+
 ## Change text, dates or links
-Open `js/config.js` in any text editor. Change only the text inside `"quotes"`, save, and refresh the browser.
+Open `js/config.js` (Hindi) or `delhi/config.js` (English) in any text editor. Change only the text inside `"quotes"`, save, and refresh the browser.
 
 | To change | Look for |
 |---|---|
-| Names and parents | `couple` |
+| Names and parents | `couple` (English page: `delhi/config.js`) |
 | Any Hindi sentence | `text` |
 | Date shown in the three hearts | `reveal` |
 | Countdown date (for example 11 January) | `countdown`: change both `target` and `label` |
@@ -43,7 +55,7 @@ The address below assumes the repository is named `akanksha-weds-anmol`:
 3. On the next page, click the **uploading an existing file** link.
 4. From this folder, drag in **only** these:
    - `index.html`
-   - `css`, `js`, `assets`, `audio`, `tools` (folders)
+   - `css`, `js`, `assets`, `audio`, `tools`, `delhi` (folders)
    - `README.md` and `.nojekyll`
 
    > ⚠️ **Do not upload `sample_card`, `code_artifact.md`, `PLAN.md`, `CLAUDE.md`, `STATUS.md`, `originals` or `dev`.** The repository is public. These hold another couple's photos, your private notes, very large source images and test scripts.
@@ -64,10 +76,11 @@ If you pick a different repository name, replace the old address everywhere in t
   & "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --headless=new --hide-scrollbars --force-device-scale-factor=1 --window-size=1200,630 --virtual-time-budget=8000 --screenshot="$PWD\tools\og.png" "$PWD\tools\og-image.html"
   ```
   Then save `tools/og.png` as `assets/og-image.jpg` (open it in Paint → Save as JPEG) and delete the PNG.
+- The English card's picture is made from `tools/og-image-delhi.html` the same way. Save it as `assets/og-image-delhi.jpg`.
 
 ## Check on real phones before sending
 Send the live link to yourself on WhatsApp and check on both an Android phone and an iPhone, if you can:
-- [ ] The link shows the preview picture and title.
+- [ ] The link shows the preview picture and title. Check **both** links (the Hindi one and the one ending in `/delhi/`).
 - [ ] Tapping the envelope starts the music.
 - [ ] Scratching a heart does **not** scroll the page, while swiping elsewhere does.
 - [ ] The share button, "लोकेशन देखें" and "कैलेंडर में जोड़ें" buttons work.
