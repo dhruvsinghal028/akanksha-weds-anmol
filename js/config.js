@@ -164,7 +164,7 @@ window.WEDDING = {
     },
     {
       id: "haldi",
-      name: "हल्दी कार्निवल",
+      name: "रंग-ए-हल्दी",
       dateLabel: "बुधवार, 13 जनवरी 2027",
       timeLabel: "सुबह 11:00 बजे",
       note: "",
